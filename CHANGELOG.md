@@ -6,6 +6,10 @@ All notable changes to `template_newspaper` are documented here. The format foll
 
 ## [Unreleased]
 
+### Fixed
+
+- The README now links to the CI guide in the main template repository.
+
 ## [2.0.0] - 2026-12-26
 
 ### Added
